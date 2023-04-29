@@ -1,9 +1,11 @@
-### KLE TECHNOLOGICAL UNIVERSITY, MSSCET, BELAGAVI CAMPUS
-## Engineering Exploration 2022-23(Even)
+KLE TECHNOLOGICAL UNIVERSITY, MSSCET, BELAGAVI CAMPUS
+
+Engineering Exploration 2022-23(Even)
 
 ***
 
-# TEAM - C4
+TEAM - C4
+
   Team Members:
   1. Akash Halli
   2. Jamuna Pulpatli
